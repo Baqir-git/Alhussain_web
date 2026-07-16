@@ -1,26 +1,39 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../styles/variables.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  @apply bg-slate-50 text-slate-900;
   font-family: Arial, Helvetica, sans-serif;
+  background-image: radial-gradient(circle at top left, rgba(15, 76, 129, 0.08), transparent 28%), linear-gradient(180deg, #f8fafc 0%, #f8fafc 100%);
+}
+
+::selection {
+  @apply bg-primary/20 text-slate-900;
+}
+
+.soft-card {
+  @apply rounded-3xl border border-slate-200 bg-white shadow-sm;
+}
+
+.surface-panel {
+  @apply rounded-3xl border border-slate-200 bg-white shadow-sm;
+}
+
+.section-shell {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.eyebrow {
+  @apply text-sm font-semibold uppercase tracking-[0.3em] text-primary;
 }

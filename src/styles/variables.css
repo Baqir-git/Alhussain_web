@@ -1,0 +1,14 @@
+/* Design tokens referenced outside Tailwind's config (e.g. inline
+   styles, third-party components that don't read tailwind.config.js).
+   Keep these in sync with the `colors.primary` values in
+   tailwind.config.js — they're duplicated here on purpose so plain
+   CSS/inline-style consumers don't need to import JS config. */
+:root {
+  --color-primary: #0f4c81;
+  --color-primary-light: #3b82f6;
+  --color-primary-dark: #0a3559;
+  --color-secondary: #d4a017;
+
+  --radius-default: 0.5rem;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
