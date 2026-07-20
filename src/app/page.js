@@ -7,17 +7,17 @@ import PropertyCard from "@/components/PropertyCard";
 const highlights = [
   {
     title: "Trusted dealer contact",
-    text: "Connect directly through WhatsApp or email with no hidden fees.",
+    text: "Connect directly through WhatsApp or email easily.",
     icon: "✅",
   },
   {
     title: "Curated by society",
-    text: "Browse listings grouped by trusted communities in Lahore and Gwadar.",
+    text: "Browse listings grouped by trusted communities.",
     icon: "🏘️",
   },
   {
     title: "Easy for buyers and investors",
-    text: "Search, compare, and save properties without creating an account.",
+    text: "Search, compare, and look for properties without creating an account.",
     icon: "🔍",
   },
 ];

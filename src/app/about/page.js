@@ -10,7 +10,7 @@ export default function AboutPage() {
     <div>
       <Hero
         title="About Us"
-        subtitle="Helping people find the right property across Lahore's top societies."
+        subtitle="Helping people find the right property across top societies."
       />
 
       <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
@@ -19,7 +19,7 @@ export default function AboutPage() {
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-primary">About the brand</p>
             <h2 className="mt-3 text-2xl font-semibold text-slate-900">A faster, clearer way to move forward in real estate.</h2>
             <p className="mt-4 text-slate-600">
-              We connect buyers and renters with trusted dealers across Lahore’s leading societies. Every listing on this platform is designed to feel simple to explore and easy to act on.
+              We connect buyers and renters with trusted dealers across leading societies. Every listing on this platform is designed to feel simple to explore and easy to act on.
             </p>
             <p className="mt-4 text-slate-600">
               Whether you are seeking a premium plot, a family home, or a rental unit, our goal is to make the search straightforward and the contact process instant.
@@ -31,7 +31,7 @@ export default function AboutPage() {
             <ul className="mt-4 space-y-3 text-sm text-slate-300">
               <li>• Direct dealer contact without unnecessary friction</li>
               <li>• Clean browsing for sale, rent, and premium plots</li>
-              <li>• A consistent experience across desktop and mobile</li>
+              <li>• Easily get property of your dreams</li>
             </ul>
           </div>
         </div>

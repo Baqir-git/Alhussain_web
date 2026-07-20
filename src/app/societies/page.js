@@ -5,7 +5,7 @@ import CitySelector from "@/components/CitySelector";
 
 export const metadata = {
   title: "Societies",
-  description: "Browse properties by society across Lahore and Gwadar.",
+  description: "Browse properties by society across Pakistan.",
 };
 
 function getSelectedCity(rawCity) {
@@ -35,11 +35,10 @@ export default async function SocietiesPage({ searchParams }) {
         <div className="section-shell">
           <p className="eyebrow text-sky-300">Explore</p>
           <h1 className="mt-3 text-3xl font-bold sm:text-4xl">
-            Browse by Society
+            Browse by Societies in any city
           </h1>
           <p className="mt-3 max-w-xl text-slate-300">
-            Find properties in {selectedCity}'s most sought-after communities. Each society page shows
-            available listings and developer brochures.
+            Find properties in {selectedCity}'s most sought-after communities. Contact us for any inquiries related to any Society.
           </p>
           <div className="mt-5">
             <CitySelector
