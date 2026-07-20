@@ -14,7 +14,7 @@ export default function Footer() {
               <h3 className="text-lg font-semibold text-white">{SITE_NAME}</h3>
             </div>
             <p className="mt-3 max-w-md text-sm text-slate-400">
-              A refined real estate marketplace for buyers, renters, and investors across Lahore.
+              A refined real estate marketplace for buyers, renters, and investors across Pakistan.
             </p>
           </div>
 
